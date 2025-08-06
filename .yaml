@@ -1,0 +1,72 @@
+
+---
+
+## 🛠️ Tech Stack
+
+- **React 18**
+- **React Router DOM**
+- **Redux Toolkit**
+- **Tailwind CSS**
+- **Jest** & **React Testing Library**
+
+---
+
+## 🧩 Key Components
+
+| Component         | Responsibility                                      |
+|------------------|------------------------------------------------------|
+| `Header`          | Navigation, user info, login/logout, cart info      |
+| `Body`            | Main homepage - filters, search, and restaurant list |
+| `RestaurantCard`  | Displays individual restaurant details              |
+| `RestaurantMenu`  | Shows restaurant menu and categories                |
+| `ItemList`        | Lists food items with Add to Cart buttons           |
+| `RestaurantItem`  | Accordion for each category                         |
+| `Cart`            | Shows added items and supports clearing the cart    |
+| `Grocery`         | Lazy-loaded page (example route)                    |
+| `UserContext`     | Stores global logged-in user info                   |
+
+---
+
+## 📦 Redux Store
+
+- `appStore.js`: Main store setup using `configureStore`
+- `cartslice.js`: Handles cart state with actions:
+  - `addItem`
+  - `removeItem`
+  - `clearCart`
+
+---
+
+## ⚙️ Custom Hooks
+
+| Hook                     | Description                                      |
+|--------------------------|--------------------------------------------------|
+| `useListOfRestaurants`   | Fetches and filters restaurant list              |
+| `useRestaurantMenu`      | Fetches menu data for a restaurant by ID         |
+| `useOnlineStatus`        | Detects if the user is online or offline         |
+
+---
+
+## 🧪 Testing
+
+Tests written using **React Testing Library** for:
+- Header rendering
+- Cart item counts
+- Login/Logout button toggle
+- RestaurantCard display
+- Body load with mocked fetch data
+
+---
+
+## 📸 Screenshots
+
+> Add screenshots if needed (mobile & desktop)
+
+---
+
+## 📝 How to Run
+
+1. **Clone the repo**
+   ```bash
+   git clone https://github.com/your-username/your-repo.git
+   cd your-repo
